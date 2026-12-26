@@ -2,6 +2,8 @@
 
 Learn eight beginner yoga poses, one small step at a time. A drawn person moves into each pose while you follow. It runs in the browser on computers and phones.
 
+**Try it: https://aravinda89.github.io/FirstAsana/**
+
 ## What is in it
 
 - **Eight poses in order**: Easy Pose, Mountain, Standing Forward Fold, Cat-Cow, Child's Pose, Cobra, Tree, Corpse Pose.
