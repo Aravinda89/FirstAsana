@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Learn eight beginner yoga poses, one small step at a time, with moving pictures.">
+<title>First Asana: beginner yoga, one step at a time</title>
+<meta name="theme-color" content="#dce8ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b2b38" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23dce8ea'/%3E%3Ccircle cx='16' cy='8' r='4' fill='%23bd8055'/%3E%3Cpath d='M16 12c-4 0-5 4-5 9h10c0-5-1-9-5-9z' fill='%230e8480'/%3E%3Cpath d='M5 24c0-3 5-4 11-4s11 1 11 4-5 3-11 3-11 0-11-3z' fill='%2322364f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Mukta:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main id="home">
+  <header class="intro">
+    <div>
+      <h1>First Asana</h1>
+      <p>Eight beginner poses, one small step at a time. Do them in order, from sitting to resting.</p>
+    </div>
+    <button type="button" class="go" id="start"></button>
+  </header>
+  <ol id="chart"></ol>
+  <section class="safety">
+    <h2>Before you start</h2>
+    <p>Move slowly. A gentle stretch is fine, but pain is not. Stop if something hurts or if you feel dizzy.</p>
+    <p>Ask your doctor first if you are pregnant, or if you have a knee, hip or back problem, poor balance, glaucoma or severe high blood pressure. This app cannot see you, so a teacher is the best help when you are unsure.</p>
+  </section>
+</main>
+
+<main id="lesson" hidden>
+  <section id="stage" aria-label="Picture of this step">
+    <svg id="picture" aria-hidden="true"></svg>
+    <div class="stage-top"><button type="button" class="quiet" id="home-btn">All poses</button></div>
+    <div id="breath" aria-hidden="true" hidden><i></i><span></span></div>
+    <p id="viewName"></p>
+    <button type="button" class="quiet" id="again">Show again</button>
+  </section>
+  <section id="panel" aria-label="What to do">
+    <div class="heading"><h1 id="name"></h1><p class="where" id="where"></p></div>
+    <div aria-live="polite">
+      <p id="say"></p>
+      <p id="tip"></p>
+    </div>
+    <div id="count" hidden></div>
+    <button type="button" id="easier">Too hard? See an easier way</button>
+    <div class="push"></div>
+    <details id="care"><summary>Take care</summary><p></p></details>
+    <div class="nav"><button type="button" class="back" id="prev">Back</button><button type="button" class="go" id="next"></button></div>
+  </section>
+  <nav id="strip" aria-label="Steps"></nav>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

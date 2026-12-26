@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Every step on one sheet</title>
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+  body { display: block; margin: 0; padding: 12px; overflow: auto; height: auto; }
+  h2 { font-size: 15px; margin: 8px 0 4px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cell { width: 300px; border: 1px solid #0002; background: var(--wall, #dfeaec); }
+  .cell svg { display: block; width: 100%; height: 250px; }
+  .cell p { margin: 0; padding: 4px 6px; font-size: 12px; background: #fff; color: #222; min-height: 32px; }
+</style>
+<div id="sheet"></div>
+<script type="module">
+  // Used by tools/check.mjs --sheet. ?pose=tree shows one lesson.
+  import { POSES } from '../js/data/poses.js';
+  import { sceneSVG } from '../js/scene.js';
+  const only = new URLSearchParams(location.search).get('pose');
+  document.getElementById('sheet').innerHTML = POSES.filter((p) => !only || p.id === only).map((p) => `<h2>${p.name}</h2><div class="row">${[...p.steps, { ...p.easier, say: `EASIER: ${p.easier.say}` }].flatMap((s) => (s.flow ? [{ ...s, pose: s.flow[0] }, { ...s, pose: s.flow[1] }] : [s])).map((s) => `<div class="cell">${sceneSVG(p, s, 300, 250)}<p>${s.say}</p></div>`).join('')}</div>`).join('');
+  document.body.dataset.ready = '1';
+</script>
